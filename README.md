@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # flutter_shopping_app_sprintXmicrosoft
 ##  Project Overview
 This is a Flutter-based shopping application built as part of the Sprint X Microsoft program.  
